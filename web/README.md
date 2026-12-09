@@ -238,7 +238,7 @@ the `.ui` root. The gallery supplies local netfyr fonts; the package includes
 neither fonts nor logo artwork. Without those fonts it uses system fallbacks.
 Applications can override the `--ui-*` properties for their deployment.
 
-The component code uses MIT; bundled Highlight.js uses BSD-3-Clause (see
+The component code uses Apache-2.0; bundled Highlight.js uses BSD-3-Clause (see
 `src/vendor/highlightjs/LICENSE`). The gallery's fonts use SIL OFL 1.1 and its
 flame artwork has reserved rights. Package metadata does not grant mark rights.
 See the gallery's asset notices and the repository's `LICENSES.md`.

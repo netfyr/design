@@ -12,7 +12,7 @@ for (const file of [...sources.filter(file => file.endsWith('.js')), 'scripts/bu
 }
 const manifest = JSON.parse(await readFile(path.join(root, 'package.json'), 'utf8'));
 assert.equal(manifest.type, 'module');
-assert.equal(manifest.license, 'MIT');
+assert.equal(manifest.license, 'Apache-2.0');
 assert.deepEqual(manifest.exports, {
   '.': './src/components.js', './styles.css': './src/components.css',
   './theme.js': './src/theme.js', './theme.css': './src/theme.css',

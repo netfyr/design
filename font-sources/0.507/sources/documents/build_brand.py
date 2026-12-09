@@ -119,7 +119,7 @@ rule(663)
 section('The mark',M,689)
 para('Use the orange flame upright with a transparent interior. Leave 16 SVG units of clear space. The wordmark uses Sans Bold (700): align n with the smaller flame tip and y with the flame base; keep a 32-unit gap. Minimum widths: flame 16 px, full logo 92 px.',M,712,size=9.6,leading=12.8)
 section('Project and rights',RIGHT,689)
-para('netfyr is independent and is not endorsed by Red Hat. The fonts use SIL OFL 1.1. The netfyr name and standalone flame, logo and wordmark remain reserved. Website code uses MIT.',RIGHT,712,size=9.8,leading=13.3)
+para('netfyr is independent and is not endorsed by Red Hat. The fonts use SIL OFL 1.1. The netfyr name and standalone flame, logo and wordmark remain reserved. Website code uses Apache-2.0.',RIGHT,712,size=9.8,leading=13.3)
 
 page('Flame construction','Two right triangles, one lower half-disk and a single expanded boundary.')
 DW=(CW-30)/3;DS=139;DY=149

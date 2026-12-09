@@ -4,7 +4,7 @@
   controls, scoped `.ui` styles, semantic `--ui-*` properties and opt-in behavior.
 - Components use netfyr styling with light and dark modes. Keep SpecDoc branding
   in its deployment configuration. Do not copy application source into
-  this MIT package; SpecDoc's code has a separate AGPL license.
+  this Apache-2.0 package; SpecDoc's code has a separate AGPL license.
 - Read [shared principles](../principles.md) and `README.md` for the public API.
   Browser focus, input and navigation conventions take precedence over terminal
   geometry and keys. Reuse W4/W5/W6/W7/W9 for clear, relevant feedback.

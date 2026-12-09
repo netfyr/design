@@ -4,7 +4,7 @@
   "private": true,
   "description": "HTML, CSS and JavaScript interface components",
   "type": "module",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "exports": {
     ".": "./src/components.js",
     "./styles.css": "./src/components.css",
@@ -14,7 +14,8 @@
   "files": [
     "src",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "NOTICE"
   ],
   "sideEffects": ["**/*.css"]
 }

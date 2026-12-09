@@ -22,10 +22,10 @@ export const sources = [
     .map(id => `tui/screenshots/${id}.gif`),
   'tui/screenshots/settings.png',
   'src/components.css', 'src/components.js', 'src/code.js', 'src/theme.js', 'src/theme.css',
-  'README.md', 'LICENSE', ...vendorFiles,
+  'README.md', 'LICENSE', 'NOTICE', ...vendorFiles,
 ];
 export const packageFiles = [
-  'package.json', 'README.md', 'LICENSE',
+  'package.json', 'README.md', 'LICENSE', 'NOTICE',
   'src/components.css', 'src/components.js', 'src/code.js', 'src/theme.js', 'src/theme.css', ...vendorFiles,
 ];
 export const fonts = [
@@ -82,7 +82,7 @@ export async function build() {
     await copyFile(await sourcePath(file), destination);
   }
   await writeFile(path.join(output, 'LICENSES.md'),
-    'Web component and gallery code: MIT; see LICENSE.\n' +
+    'Web component and gallery code: Apache-2.0; see LICENSE and NOTICE.\n' +
     'Vendored Highlight.js: BSD-3-Clause; see src/vendor/highlightjs/LICENSE.\n' +
     'netfyr Sans, Mono and Symbols fonts, including all glyphs: SIL OFL 1.1; see assets/fonts/OFL.txt and assets/fonts/symbols-NOTICE.txt.\n' +
     'Standalone netfyr flame, logo and wordmark artwork is all rights reserved. Font and code licenses do not grant trademark permission to use the marks as another project\'s identity.\n');
