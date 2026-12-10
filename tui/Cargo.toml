@@ -2,7 +2,7 @@
 name = "netfyr-tui-design"
 version = "0.1.0"
 edition = "2024"
-license = "MIT"
+license = "Apache-2.0"
 description = "Shared terminal components and design reference for netfyr"
 
 [dependencies]

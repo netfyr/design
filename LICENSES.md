@@ -1,8 +1,8 @@
 # Licenses and marks
 
-- Website software and build scripts outside `font-sources/`: MIT, in `LICENSE`.
-- Shared terminal components and their documentation under `tui/`: MIT, in `tui/LICENSE`.
-- Web components and their gallery under `web/`: MIT, in `web/LICENSE`, except
+- Website software and build scripts outside `font-sources/`: Apache-2.0, in `LICENSE`.
+- Shared terminal components and their documentation under `tui/`: Apache-2.0, in `tui/LICENSE`.
+- Web components and their gallery under `web/`: Apache-2.0, in `web/LICENSE`, except
   vendored Highlight.js under `web/src/vendor/highlightjs/`: BSD-3-Clause,
   in that directory's `LICENSE`.
 - netfyr Sans, Mono and Symbols fonts, including their glyphs, and the font source

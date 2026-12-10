@@ -45,4 +45,4 @@ every refresh. Display observed numbers directly; marker motion supplements
 them.
 
 The flame is reserved artwork; see its [notice](assets/flame-NOTICE.txt).
-Rendering code uses the crate's MIT license.
+Rendering code uses the crate's Apache-2.0 license.
